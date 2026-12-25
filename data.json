@@ -1,0 +1,183 @@
+{
+  "profile": {
+    "name": "Sufal Saha",
+    "initials": "SS",
+    "tagline": "Aspiring Full-Stack (MERN) Developer",
+    "status": "Open to Internships & Collaborations",
+    "location": "Kolkata, West Bengal, India",
+    "timezone": "Asia/Kolkata",
+    "email": "sufals172@gmail.com",
+    "github": "https://github.com/sufals172-cloud",
+    "linkedin": "https://www.linkedin.com/in/sufal-saha-45a661327/",
+    "resumeUrl": "",
+    "bio": [
+      "I'm a Computer Science student (2024–2028) and aspiring MERN Stack Developer passionate about crafting fast, clean, and user-focused web applications.",
+      "I'm currently mastering React + Vite on the frontend and moving into Backend engineering (Node.js, Express, MongoDB & AI APIs) right after February 2027."
+    ],
+    "roles": [
+      "Aspiring MERN Stack Developer",
+      "React + Vite Learner",
+      "C++ & Java Programmer",
+      "Future Full-Stack Engineer"
+    ]
+  },
+  "roadmap": [
+    {
+      "phase": "Now — Feb 2027",
+      "title": "Modern Frontend",
+      "detail": "Building reusable UIs, hooks, state management, and responsive layouts with React + Vite.",
+      "state": "active"
+    },
+    {
+      "phase": "Mar 2027+",
+      "title": "Backend & Databases",
+      "detail": "Diving deep into Node.js, Express.js REST APIs, MongoDB, SQL, auth, and deployment.",
+      "state": "upcoming"
+    },
+    {
+      "phase": "2027 – 2028",
+      "title": "Full-Stack + AI Integration",
+      "detail": "Connecting this portfolio's Contact Form & AI Copilot to my own live backend API.",
+      "state": "planned"
+    }
+  ],
+  "education": [
+    {
+      "period": "2024 – 2028",
+      "degree": "Bachelor's Degree in Computer Science",
+      "institution": "Swami Vivekananda University",
+      "status": "Currently Pursuing",
+      "highlights": [
+        "Core focus on Data Structures, C++, Java, DBMS/SQL, and Web Development",
+        "Hands-on self-study across modern JavaScript, React + Vite, and the MERN ecosystem"
+      ]
+    },
+    {
+      "period": "Completed in 2024",
+      "degree": "Higher Secondary (H.S.)",
+      "institution": "Kalyangarh Vidyamandir (H.S.)",
+      "status": "Completed",
+      "highlights": [
+        "Built analytical foundation before transitioning into Computer Science"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "JavaScript",
+      "category": "Languages",
+      "level": "Core",
+      "note": "ES6+, async/await, Fetch API, DOM manipulation, and interactive UI logic."
+    },
+    {
+      "name": "C++",
+      "category": "Languages",
+      "level": "Core",
+      "note": "Strong programming fundamentals, problem solving, and OOP concepts."
+    },
+    {
+      "name": "Java",
+      "category": "Languages",
+      "level": "Core",
+      "note": "Object-oriented programming and computer science coursework."
+    },
+    {
+      "name": "SQL",
+      "category": "Languages",
+      "level": "Familiar",
+      "note": "Relational queries, schema basics, and database fundamentals."
+    },
+    {
+      "name": "React.js",
+      "category": "Frontend",
+      "level": "Learning Now",
+      "note": "Currently building component-driven interfaces and mastering hooks."
+    },
+    {
+      "name": "Vite",
+      "category": "Frontend",
+      "level": "Learning Now",
+      "note": "Fast modern dev server and bundling workflow for React apps."
+    },
+    {
+      "name": "HTML & CSS",
+      "category": "Frontend",
+      "level": "Core",
+      "note": "Semantic markup, responsive CSS Grid/Flexbox, animations, and accessibility."
+    },
+    {
+      "name": "Next.js",
+      "category": "Frontend",
+      "level": "Exploring",
+      "note": "Part of my full-stack React learning roadmap."
+    },
+    {
+      "name": "Node.js",
+      "category": "Backend",
+      "level": "Next (Mar 2027)",
+      "note": "Scheduled right after February 2027 to power REST APIs and this portfolio."
+    },
+    {
+      "name": "Express.js",
+      "category": "Backend",
+      "level": "Next (Mar 2027)",
+      "note": "Routing, middleware, validation, and backend API architecture."
+    },
+    {
+      "name": "MongoDB",
+      "category": "Backend",
+      "level": "Next (Mar 2027)",
+      "note": "NoSQL document modeling and persistence for full-stack MERN projects."
+    },
+    {
+      "name": "Git & GitHub",
+      "category": "Tools",
+      "level": "Core",
+      "note": "Version control, branching workflows, and GitHub Pages deployment."
+    }
+  ],
+  "projects": [
+    {
+      "id": "weather-app",
+      "number": "01",
+      "title": "Weather App",
+      "status": "Live",
+      "summary": "Responsive real-time weather dashboard that fetches current conditions, temperature, and key atmospheric details for any searched city using WeatherAPI.",
+      "problem": "Users need a fast, clutter-free way to check current weather for any city across desktop and mobile without heavy apps.",
+      "architecture": "Vanilla HTML, CSS, and modular JavaScript consuming WeatherAPI asynchronously via Fetch API with responsive layouts and error handling.",
+      "outcome": "Deployed live on GitHub Pages with clean mobile responsiveness and instant city lookup.",
+      "tags": ["HTML & CSS", "JavaScript", "WeatherAPI", "Responsive UI"],
+      "liveUrl": "https://sufals172-cloud.github.io/Weather-App/",
+      "githubUrl": "https://github.com/sufals172-cloud/Weather-App",
+      "featured": true
+    },
+    {
+      "id": "react-vite-project",
+      "number": "02",
+      "title": "React + Vite Showcase",
+      "status": "In Progress",
+      "summary": "Currently building modular UI components, dynamic state flows, and API-driven views as part of my React + Vite frontend sprint (through February 2027).",
+      "problem": "Transitioning from vanilla DOM scripting to scalable, component-based architecture with instant HMR and clean state management.",
+      "architecture": "React.js + Vite with reusable components, hooks, and responsive design tokens.",
+      "outcome": "Shipping soon on GitHub — this slot is ready to swap with a single entry in data.json.",
+      "tags": ["React.js", "Vite", "JavaScript", "HTML & CSS"],
+      "liveUrl": "",
+      "githubUrl": "https://github.com/sufals172-cloud",
+      "featured": false
+    },
+    {
+      "id": "portfolio-backend-api",
+      "number": "03",
+      "title": "Portfolio Backend & AI API",
+      "status": "Planned · Mar 2027",
+      "summary": "Planned Node.js + Express + MongoDB backend that will plug directly into this portfolio to persist contact messages and upgrade the AI assistant to a live LLM endpoint.",
+      "problem": "Static portfolios can't store contact submissions securely or run server-side LLM calls without exposing API keys.",
+      "architecture": "REST API with Express.js, MongoDB storage, rate limiting, CORS protection, and a serverless/API-backed AI copilot route.",
+      "outcome": "Frontend hooks are already wired in script.js — ready to connect once backend development begins after February 2027.",
+      "tags": ["Node.js", "Express.js", "MongoDB", "JavaScript"],
+      "liveUrl": "",
+      "githubUrl": "https://github.com/sufals172-cloud/myportfolio",
+      "featured": false
+    }
+  ]
+}

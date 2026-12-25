@@ -1,305 +1,549 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sufal Saha </title>
+    <title>Sufal Saha — Aspiring Full-Stack (MERN) Developer</title>
+    <meta name="description" content="Portfolio of Sufal Saha, a Computer Science student (2024–2028) from Kolkata learning React + Vite and building toward full-stack MERN & AI-powered web applications.">
+    <meta name="author" content="Sufal Saha">
+    <meta name="theme-color" content="#07090e">
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sufal Saha — Aspiring Full-Stack (MERN) Developer">
+    <meta property="og:description" content="CS Student (2024–2028) learning React + Vite today, moving into Backend & AI APIs in March 2027.">
+    <meta property="og:image" content="profile.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sufal Saha — Full-Stack Developer Portfolio">
+    <meta name="twitter:description" content="Interactive portfolio featuring a Ctrl+K command palette, portfolio AI copilot, and backend-ready architecture.">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="alternate" type="text/plain" href="llms.txt" title="LLM Profile Summary">
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Structured Data for Search & AI Agents -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Sufal Saha",
+      "jobTitle": "Aspiring Full-Stack (MERN) Developer",
+      "email": "mailto:sufals172@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kolkata",
+        "addressRegion": "West Bengal",
+        "addressCountry": "IN"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Swami Vivekananda University"
+      },
+      "sameAs": [
+        "https://github.com/sufals172-cloud",
+        "https://www.linkedin.com/in/sufal-saha-45a661327/"
+      ],
+      "knowsAbout": ["JavaScript", "C++", "Java", "SQL", "React.js", "Vite", "HTML", "CSS", "Node.js", "Express.js", "MongoDB", "Git"]
+    }
+    </script>
 </head>
-
 <body>
+    <!-- Ambient Background Layers -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--primary" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--secondary" aria-hidden="true"></div>
 
-    <!-- Header -->
-    <header>
-        <nav>
-            <h1>Full Stack Developer</h1>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-          <ul>
-    <li><a href="#about">About</a></li>
-    <li><a href="#education">Education</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#contact">Contact</a></li>
-</ul>
+    <!-- Skip Link for Accessibility -->
+    <a class="skip-link" href="#about">Skip to content</a>
 
+    <!-- Header / Navbar -->
+    <header class="site-header" id="siteHeader">
+        <nav class="nav-inner" aria-label="Primary Navigation">
+            <a href="#about" class="brand" aria-label="Sufal Saha Home">
+                <span class="brand-bracket">&lt;</span>Sufal<span class="brand-bracket">/&gt;</span>
+            </a>
 
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link active">About</a></li>
+                <li><a href="#overview" class="nav-link">Now</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button type="button" class="cmd-trigger" id="cmdTrigger" aria-label="Open Command Palette">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span class="cmd-trigger-text">Quick jump</span>
+                    <kbd>Ctrl K</kbd>
+                </button>
+
+                <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">
+                    <i class="fa-solid fa-sun" id="themeIcon"></i>
+                </button>
+
+                <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
         </nav>
     </header>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="about-text">
-            <h2>Hello, I'm <span>Sufal Saha</span></h2>
-<div class="role-wrapper">
-    <span id="typing"></span>
-    <span class="typing-cursor"></span>
-</div>
+    <main>
+        <!-- Hero / About Section -->
+        <section id="about" class="hero container">
+            <div class="hero-content reveal">
+                <div class="status-badge">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    <span>Open to Internships &amp; Collaborations</span>
+                </div>
 
-            <!-- <p class="typing-text">
-    <span id="typing"></span><span class="typing-cursor">|</span>
-</p> -->
+                <h1 class="hero-title">
+                    Hello, I'm
+                    <span class="gradient-text">Sufal Saha</span>
+                </h1>
 
+                <div class="role-row" aria-live="polite">
+                    <span class="role-prompt">&gt;_</span>
+                    <span id="typing" class="typing-text">Aspiring MERN Stack Developer</span>
+                    <span class="typing-cursor" aria-hidden="true"></span>
+                </div>
 
-            <p>
-    I’m an aspiring MERN Stack Developer passionate about building
-    modern and user-friendly web applications. I work with
-    MongoDB, Express.js, React.js, and Node.js, and I’m continuously
-    improving my skills through hands-on projects.
-</p>
+                <p class="hero-bio">
+                    I'm a Computer Science student (2024–2028) passionate about building fast, clean,
+                    and user-focused web applications. Right now I'm sharpening my frontend skills
+                    with <strong>React + Vite</strong>, and moving into <strong>Backend &amp; AI APIs</strong>
+                    after February 2027.
+                </p>
 
-<p>
-    I also have experience with C++, Java, JavaScript, SQL, and
-    modern web development technologies. My goal is to become a
-    skilled software developer and build meaningful digital solutions.
-</p>
-        </div>
+                <div class="hero-ctas">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>Explore Projects</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <button type="button" class="btn btn-secondary" id="heroAiBtn">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>Ask Sufal AI</span>
+                    </button>
+                    <a href="#contact" class="btn btn-ghost">
+                        <i class="fa-regular fa-paper-plane"></i>
+                        <span>Contact</span>
+                    </a>
+                </div>
 
-        <div class="profile">
-            <img src="profile.jpg" alt="My Profile Photo">
-        </div>
-    </section>
+                <div class="hero-socials">
+                    <a href="https://github.com/sufals172-cloud" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="social-pill">
+                        <i class="fa-brands fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/sufal-saha-45a661327/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="social-pill">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="mailto:sufals172@gmail.com" aria-label="Send Email" class="social-pill">
+                        <i class="fa-regular fa-envelope"></i>
+                        <span>sufals172@gmail.com</span>
+                    </a>
+                </div>
+            </div>
 
+            <div class="hero-visual reveal">
+                <div class="portrait-card spotlight-card">
+                    <div class="portrait-ring" aria-hidden="true"></div>
+                    <img
+                        src="profile.jpg"
+                        alt="Portrait of Sufal Saha, Computer Science student and aspiring Full-Stack Developer"
+                        class="portrait-img"
+                        width="320"
+                        height="320"
+                        fetchpriority="high"
+                    >
+                    <div class="portrait-caption">
+                        <span class="caption-mono">BUILD · LEARN · SHIP</span>
+                        <span class="caption-loc"><i class="fa-solid fa-location-dot"></i> Kolkata, IN</span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
+        <!-- Bento Overview / Currently Building -->
+        <section id="overview" class="section container">
+            <div class="section-header reveal">
+                <span class="section-kicker">01 // OVERVIEW</span>
+                <h2>What I'm Building Now</h2>
+                <p class="section-subtitle">
+                    A transparent snapshot of my engineering path toward the <span class="accent">2027–2028 AI &amp; Full-Stack</span> era.
+                </p>
+            </div>
 
-    <!-- Education Section -->
+            <div class="bento-grid">
+                <!-- Learning Roadmap Card -->
+                <article class="bento-card bento-card--wide spotlight-card reveal">
+                    <div class="card-top">
+                        <span class="mono-label"><i class="fa-solid fa-route"></i> ENGINEERING ROADMAP</span>
+                        <span class="chip chip--live">Frontend Sprint</span>
+                    </div>
+                    <div class="roadmap-list" id="roadmapList">
+                        <!-- Hydrated dynamically from data.json -->
+                    </div>
+                </article>
 
-<section id="education">
-    <h2>Education</h2>
+                <!-- Live Kolkata Clock Card -->
+                <article class="bento-card spotlight-card reveal">
+                    <div class="card-top">
+                        <span class="mono-label"><i class="fa-regular fa-clock"></i> LOCAL TIME</span>
+                        <span class="chip">IST · UTC+5:30</span>
+                    </div>
+                    <div class="clock-display">
+                        <div class="clock-time" id="liveClock">--:--:--</div>
+                        <div class="clock-date" id="liveDate">Kolkata, West Bengal</div>
+                    </div>
+                    <p class="bento-note">Async-friendly &amp; quick to respond via email or LinkedIn.</p>
+                </article>
 
+                <!-- Quick Stats Card -->
+                <article class="bento-card spotlight-card reveal">
+                    <div class="card-top">
+                        <span class="mono-label"><i class="fa-solid fa-terminal"></i> SNAPSHOT</span>
+                        <span class="chip">v2.0</span>
+                    </div>
+                    <div class="mini-stats">
+                        <div class="mini-stat">
+                            <strong>CS '28</strong>
+                            <span>B.Sc. / Bachelor's</span>
+                        </div>
+                        <div class="mini-stat">
+                            <strong>React</strong>
+                            <span>Learning w/ Vite</span>
+                        </div>
+                        <div class="mini-stat">
+                            <strong>Mar '27</strong>
+                            <span>Backend Launch</span>
+                        </div>
+                        <div class="mini-stat">
+                            <strong>API</strong>
+                            <span>Backend-Ready UI</span>
+                        </div>
+                    </div>
+                </article>
 
-<p class="education-caption">
-    Building my <span>foundation</span>, shaping my future.
-</p>
+                <!-- Interactive AI Prompts Card -->
+                <article class="bento-card bento-card--wide spotlight-card reveal">
+                    <div class="card-top">
+                        <span class="mono-label"><i class="fa-solid fa-wand-magic-sparkles"></i> ASK SUFAL AI</span>
+                        <span class="chip chip--ai">Zero-Backend Ready</span>
+                    </div>
+                    <p class="bento-ai-desc">
+                        Curious about my stack, projects, or roadmap? Click a prompt below to launch my interactive portfolio assistant (ready to connect to a live LLM backend after February 2027).
+                    </p>
+                    <div class="prompt-pills">
+                        <button type="button" class="prompt-pill" data-prompt="What is Sufal's tech stack?">What's your tech stack?</button>
+                        <button type="button" class="prompt-pill" data-prompt="What are you learning right now?">What are you learning now?</button>
+                        <button type="button" class="prompt-pill" data-prompt="Show me your projects">Show me your projects</button>
+                        <button type="button" class="prompt-pill" data-prompt="When are you adding a backend?">Backend timeline?</button>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-<div class="education-timeline">
+        <!-- Education Section -->
+        <section id="education" class="section container">
+            <div class="section-header reveal">
+                <span class="section-kicker">02 // EDUCATION</span>
+                <h2>Academic Foundation</h2>
+                <p class="section-subtitle">
+                    Building my <span class="accent">foundation</span> in computer science while shipping real code.
+                </p>
+            </div>
 
-    <div class="education-item">
-        <div class="timeline-dot"></div>
-        <div class="education-content">
-            <span class="education-year">2024 – 2028</span>
-            <h3>Bachelor's Degree</h3>
-            <p class="education-course">Computer Science</p>
-            <p class="education-institution">
-                Swami Vivekananda University
-            </p>
-            <span class="education-status">Currently Pursuing</span>
-        </div>
-    </div>
+            <div class="timeline" id="educationTimeline">
+                <!-- Hydrated dynamically from data.json -->
+            </div>
+        </section>
 
-    <div class="education-item">
-        <div class="timeline-dot"></div>
+        <!-- Skills Section -->
+        <section id="skills" class="section container">
+            <div class="section-header reveal">
+                <span class="section-kicker">03 // TECH STACK</span>
+                <h2>Skills &amp; Roadmap</h2>
+                <p class="section-subtitle">
+                    Filter by layer or click any skill to see how I use it — <span class="accent">no pop-up alerts.</span>
+                </p>
+            </div>
 
-        <div class="education-content">
-            <span class="education-year">Completed in 2024</span>
-            <h3>Higher Secondary</h3>
-            <p class="education-institution">
-                Kalyangarh Vidyamandir (H.S.)
-            </p>
-        </div>
-    </div>
+            <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category" id="skillFilters">
+                <button type="button" class="filter-btn active" data-category="All" role="tab" aria-selected="true">All</button>
+                <button type="button" class="filter-btn" data-category="Languages" role="tab" aria-selected="false">Languages</button>
+                <button type="button" class="filter-btn" data-category="Frontend" role="tab" aria-selected="false">Frontend</button>
+                <button type="button" class="filter-btn" data-category="Backend" role="tab" aria-selected="false">Backend</button>
+                <button type="button" class="filter-btn" data-category="Tools" role="tab" aria-selected="false">Tools</button>
+            </div>
 
-</div>
-</section>
+            <div class="skills-grid reveal" id="skillsGrid">
+                <!-- Hydrated dynamically from data.json -->
+            </div>
 
+            <!-- Inline Skill Inspector Panel -->
+            <div class="skill-inspector spotlight-card" id="skillInspector" hidden aria-live="polite">
+                <div class="skill-inspector-content">
+                    <div class="skill-inspector-head">
+                        <strong id="inspectorName">JavaScript</strong>
+                        <span class="chip" id="inspectorLevel">Core</span>
+                    </div>
+                    <p id="inspectorNote">Select any skill card to inspect details and highlight matching projects.</p>
+                </div>
+                <div class="skill-inspector-actions">
+                    <a href="#projects" class="btn btn-ghost btn-sm" id="inspectorJumpBtn">See Matching Projects</a>
+                    <button type="button" class="icon-btn" id="inspectorClose" aria-label="Clear skill selection">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
 
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2>Technical Skills</h2>
-<p class="skills-caption">
-    My Tech Stack <span>&amp; Expertise</span>
-    <small>Technologies I use to turn ideas into practical solutions.</small>
-</p>
+        <!-- Projects Section -->
+        <section id="projects" class="section container">
+            <div class="section-header reveal">
+                <span class="section-kicker">04 // SELECTED WORK</span>
+                <h2>Featured Projects</h2>
+                <p class="section-subtitle">
+                    Honest progress: <span class="accent">1 live app today</span>, React + Vite &amp; backend APIs shipping next.
+                </p>
+            </div>
 
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Hydrated dynamically from data.json -->
+            </div>
+        </section>
 
-        <div class="skills-container">
-            <div class="skill">C++</div>
-            <div class="skill">Java</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">React Js</div>
-            <div class="skill">Next Js</div>
-            <div class="skill">Mongo DB</div>
-            <div class="skill">Express Js</div>
-            <div class="skill">Node Js</div>
-            <div class="skill">MERN Stack</div>
-            <div class="skill">Git & GitHub</div>
-        </div>
-    </section>
+        <!-- Contact Section -->
+        <section id="contact" class="section container">
+            <div class="section-header reveal">
+                <span class="section-kicker">05 // CONTACT</span>
+                <h2>Let's Build Together</h2>
+                <p class="section-subtitle">
+                    Open to internships, React + Vite collaborations, and learning opportunities.
+                </p>
+            </div>
 
-    <!-- Projects Section -->
+            <div class="contact-layout">
+                <!-- Direct Channels -->
+                <div class="contact-cards reveal">
+                    <div class="contact-card spotlight-card">
+                        <div class="contact-card-icon"><i class="fa-regular fa-envelope"></i></div>
+                        <div class="contact-card-body">
+                            <span class="mono-label">EMAIL</span>
+                            <h3>sufals172@gmail.com</h3>
+                            <p>Best way to reach me for projects, internships, or quick feedback.</p>
+                            <div class="contact-card-actions">
+                                <a href="mailto:sufals172@gmail.com?subject=Let's%20Connect" class="btn btn-primary btn-sm">
+                                    <i class="fa-regular fa-paper-plane"></i>
+                                    <span>Send Email</span>
+                                </a>
+                                <button type="button" id="copyEmailBtn" class="btn btn-secondary btn-sm">
+                                    <i class="fa-regular fa-copy"></i>
+                                    <span id="copyEmailLabel">Copy Email</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
 
-<section id="projects">
-    <h2>Featured Projects</h2>
+                    <div class="contact-card spotlight-card">
+                        <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="contact-card-body">
+                            <span class="mono-label">LOCATION</span>
+                            <h3>Kolkata, West Bengal</h3>
+                            <p>India (IST · UTC+5:30). Available for remote &amp; local collaborations.</p>
+                        </div>
+                    </div>
 
-<p class="projects-caption">
-    Turning ideas into <span>real-world applications.</span>
-</p>
+                    <div class="contact-card spotlight-card">
+                        <div class="contact-card-icon"><i class="fa-solid fa-share-nodes"></i></div>
+                        <div class="contact-card-body">
+                            <span class="mono-label">SOCIALS</span>
+                            <h3>Find Me Online</h3>
+                            <div class="contact-card-actions">
+                                <a href="https://github.com/sufals172-cloud" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>GitHub</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/sufal-saha-45a661327/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                                    <i class="fa-brands fa-linkedin"></i>
+                                    <span>LinkedIn</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-<div class="projects-container">
+                <!-- Backend-Ready Contact Form -->
+                <form class="contact-form spotlight-card reveal" id="contactForm" novalidate>
+                    <div class="card-top">
+                        <span class="mono-label"><i class="fa-solid fa-inbox"></i> SEND A MESSAGE</span>
+                        <span class="chip" id="formModeChip">Static Mode</span>
+                    </div>
 
-    <div class="project-card">
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="contactName">Name</label>
+                            <input type="text" id="contactName" name="name" placeholder="Your name" required autocomplete="name">
+                        </div>
+                        <div class="form-field">
+                            <label for="contactEmail">Email</label>
+                            <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required autocomplete="email">
+                        </div>
+                    </div>
 
-        <div class="project-number">01 / PROJECT</div>
+                    <div class="form-field">
+                        <label for="contactSubject">Subject</label>
+                        <input type="text" id="contactSubject" name="subject" placeholder="Internship, collaboration, or just saying hi">
+                    </div>
 
-        <h3>Weather App</h3>
+                    <div class="form-field">
+                        <label for="contactMessage">Message</label>
+                        <textarea id="contactMessage" name="message" rows="5" placeholder="Tell me about your project or idea..." required></textarea>
+                    </div>
 
-        <p class="project-description">
-            A responsive weather application that provides
-            current weather information for a searched city.
-            It displays temperature, weather conditions, and
-            other useful weather details using a weather API.
-        </p>
+                    <div class="form-footer">
+                        <p class="form-hint" id="formStatus" aria-live="polite">
+                            Ready for your Express/MongoDB endpoint after Feb 2027 — submits via email draft until then.
+                        </p>
+                        <button type="submit" class="btn btn-primary" id="submitFormBtn">
+                            <i class="fa-regular fa-paper-plane"></i>
+                            <span>Send Message</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
 
-        <div class="project-tech">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>WeatherAPI</span>
-        </div>
-
-        <div class="project-links">
-    <a href="https://sufals172-cloud.github.io/Weather-App/"
-       target="_blank"
-       rel="noopener noreferrer">
-        Live Demo ↗
-    </a>
-
-    <a href="https://github.com/sufals172-cloud/Weather-App"
-       target="_blank"
-       rel="noopener noreferrer">
-        GitHub ↗
-    </a>
-</div>
-    </div>
-</div>
-</section>
-
-
-
-<section id="contact">
-    <h2>Contact</h2>
-
-    <p class="contact-subtitle">
-        Let's connect and build <span>something amazing together.</span>
-    </p>
-
-    <!-- Contact Cards -->
-    <div class="contact-grid">
-
-        <!-- Email Card -->
-        <div class="contact-card">
-            <div class="contact-icon">✉</div>
-            <h3>Email</h3>
-            <p>sufals172@gmail.com</p>
-
-            <div class="contact-actions">
-                <a href="mailto:sufals172@gmail.com"
-                   class="contact-btn email-btn">
-                    <span class="btn-icon">✉</span>
-                    Send Email
-                </a>
-
-                <button type="button"
-                        id="copyEmailBtn"
-                        class="contact-btn copy-btn">
-                    <span class="btn-icon">⧉</span>
-                    Copy Email
-                </button>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="currentYear">2026</span> <strong>Sufal Saha</strong>. Built with HTML, CSS &amp; Vanilla JS — Backend-Ready for 2027.</p>
+            <div class="footer-links">
+                <a href="llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a>
+                <a href="data.json" target="_blank" rel="noopener noreferrer">data.json</a>
+                <a href="https://github.com/sufals172-cloud/myportfolio" target="_blank" rel="noopener noreferrer">Source</a>
             </div>
         </div>
-
-        <!-- Phone Card -->
-        <div class="contact-card">
-            <div class="contact-icon">☎</div>
-            <h3>Reach Me</h3>
-            <p>+91 629541****</p>
-
-            <a href="tel:+916295416638" class="contact-btn">
-                ☎ Connect
-            </a>
-        </div>
-
-        <!-- Location Card -->
-        <div class="contact-card">
-            <div class="contact-icon">⌖</div>
-            <h3>Location</h3>
-            <p>Kolkata, West Bengal</p>
-        </div>
-
-    </div>
-    <!-- End of contact-grid -->
-
-    <!-- Social Links -->
-    <div class="contact-socials">
-        <h3>Connect With Me</h3>
-
-        <!-- <div class="social-buttons">
-            <a href="https://github.com/sufals172-cloud"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="social-btn">
-                GitHub ↗
-            </a>
-
-            <a href="https://www.linkedin.com/in/sufal-saha-45a661327/"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="social-btn">
-                LinkedIn ↗
-            </a>
-        </div> -->
-
-    
-
-        <div class="social-buttons">
-            <a href="https://github.com/sufals172-cloud"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="social-btn">
-                <i class="fab fa-github"></i>
-                <span>GitHub</span>
-                <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
-
-            <a href="https://www.linkedin.com/in/sufal-saha-45a661327/"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="social-btn">
-                <i class="fab fa-linkedin"></i>
-                <span>LinkedIn</span>
-                <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
-        </div>
-    
-
-
-
-
-
-    </div>
-
-    <!-- Get In Touch -->
-    <div class="contact-cta">
-        <h3>Have a Project in Mind?</h3>
-
-        <p>
-            Open to new projects, collaboration, and opportunities.
-        </p>
-
-        <a href="mailto:sufals172@gmail.com?subject=Let's%20Connect"
-           class="contact-main-btn">
-            Get In Touch →
-        </a>
-    </div>
-
-</section>
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Sufal Saha. All Rights Reserved.</p>
     </footer>
 
-</body>
+    <!-- Floating Back-to-Top & AI Launcher -->
+    <div class="fab-stack">
+        <button type="button" class="fab-btn fab-btn--top" id="backToTop" aria-label="Back to top" hidden>
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+        <button type="button" class="fab-btn fab-btn--ai" id="aiLauncher" aria-label="Open Sufal AI Assistant" aria-expanded="false" aria-controls="aiDrawer">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <span>Ask AI</span>
+        </button>
+    </div>
 
-<script src="script.js"></script>
+    <!-- Command Palette (Ctrl + K) -->
+    <div class="modal-backdrop" id="cmdBackdrop" hidden>
+        <div class="cmd-dialog" role="dialog" aria-modal="true" aria-label="Command Palette">
+            <div class="cmd-input-wrap">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="cmdInput" placeholder="Type a command or search sections..." autocomplete="off" aria-label="Search commands">
+                <kbd>ESC</kbd>
+            </div>
+            <ul class="cmd-list" id="cmdList" role="listbox"></ul>
+            <div class="cmd-footer">
+                <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
+                <span><kbd>↵</kbd> select</span>
+                <span><kbd>Ctrl</kbd>+<kbd>K</kbd> toggle</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Case Study Modal -->
+    <div class="modal-backdrop" id="projectModalBackdrop" hidden>
+        <div class="case-dialog" role="dialog" aria-modal="true" aria-labelledby="caseTitle">
+            <div class="case-header">
+                <div>
+                    <span class="mono-label" id="caseNumber">01 // CASE STUDY</span>
+                    <h3 id="caseTitle">Project Title</h3>
+                </div>
+                <button type="button" class="icon-btn" id="caseClose" aria-label="Close case study">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="case-body">
+                <span class="chip chip--live" id="caseStatus">Live</span>
+                <p class="case-summary" id="caseSummary"></p>
+
+                <div class="case-sections">
+                    <div class="case-block">
+                        <h4><i class="fa-solid fa-circle-question"></i> Problem</h4>
+                        <p id="caseProblem"></p>
+                    </div>
+                    <div class="case-block">
+                        <h4><i class="fa-solid fa-diagram-project"></i> Architecture</h4>
+                        <p id="caseArchitecture"></p>
+                    </div>
+                    <div class="case-block">
+                        <h4><i class="fa-solid fa-flag-checkered"></i> Outcome</h4>
+                        <p id="caseOutcome"></p>
+                    </div>
+                </div>
+
+                <div class="tag-row" id="caseTags"></div>
+            </div>
+            <div class="case-footer" id="caseLinks"></div>
+        </div>
+    </div>
+
+    <!-- Ask Sufal AI Drawer -->
+    <aside class="ai-drawer" id="aiDrawer" aria-label="Sufal AI Portfolio Assistant" hidden>
+        <div class="ai-header">
+            <div class="ai-title">
+                <div class="ai-avatar"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <div>
+                    <strong>Sufal AI</strong>
+                    <span class="ai-mode-label" id="aiModeLabel">Local Knowledge Mode</span>
+                </div>
+            </div>
+            <button type="button" class="icon-btn" id="aiClose" aria-label="Close AI Assistant">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="ai-messages" id="aiMessages" aria-live="polite"></div>
+
+        <div class="ai-suggestions" id="aiSuggestions">
+            <button type="button" class="ai-chip" data-q="What is your tech stack?">Tech stack</button>
+            <button type="button" class="ai-chip" data-q="Tell me about your Weather App">Weather App</button>
+            <button type="button" class="ai-chip" data-q="What are you learning right now?">Learning now</button>
+            <button type="button" class="ai-chip" data-q="How can I contact Sufal?">Contact</button>
+        </div>
+
+        <form class="ai-form" id="aiForm">
+            <input type="text" id="aiInput" placeholder="Ask about skills, projects, education..." autocomplete="off" required>
+            <button type="submit" class="btn btn-primary btn-sm" aria-label="Send question">
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+        </form>
+    </aside>
+
+    <!-- Toast Notifications -->
+    <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="script.js" defer></script>
+</body>
 </html>

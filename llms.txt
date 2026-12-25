@@ -1,0 +1,28 @@
+# Sufal Saha — Developer Portfolio
+
+> Aspiring Full-Stack (MERN) Developer and Computer Science undergraduate (2024–2028) based in Kolkata, West Bengal, India.
+
+## About
+Sufal Saha is a CS student at Swami Vivekananda University (graduating 2028) focused on building clean, responsive, and user-friendly web applications. He is currently learning React + Vite (through February 2027) and moving into backend engineering (Node.js, Express.js, MongoDB) in March 2027.
+
+## Links
+- Email: sufals172@gmail.com
+- GitHub: https://github.com/sufals172-cloud
+- LinkedIn: https://www.linkedin.com/in/sufal-saha-45a661327/
+
+## Core Skills
+- Languages: JavaScript, C++, Java, SQL
+- Frontend: HTML & CSS, React.js (learning), Vite (learning), Next.js (exploring)
+- Backend Roadmap (starting March 2027): Node.js, Express.js, MongoDB, MERN Stack
+- Tools: Git & GitHub
+
+## Featured Projects
+- Weather App (Live): Responsive weather app powered by WeatherAPI.
+  - Live: https://sufals172-cloud.github.io/Weather-App/
+  - Code: https://github.com/sufals172-cloud/Weather-App
+- React + Vite Showcase (In Progress): Component-driven frontend project built during Jan–Feb 2027.
+- Portfolio Backend & AI API (Planned, Mar 2027): Node.js/Express/MongoDB API to power the contact form and live AI assistant.
+
+## Education
+- Bachelor's Degree in Computer Science, Swami Vivekananda University (2024–2028, Currently Pursuing)
+- Higher Secondary, Kalyangarh Vidyamandir (H.S.) (Completed 2024)
